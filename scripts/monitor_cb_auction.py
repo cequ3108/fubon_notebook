@@ -21,6 +21,7 @@ import re
 import smtplib
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -325,20 +326,30 @@ class AuctionRow:
     fee_per_ticket: int = 400
 
 
+def _urlopen_retry(req: urllib.request.Request, timeout: int = 30, retries: int = 3):
+    last_exc: BaseException | None = None
+    for attempt in range(retries):
+        try:
+            return urllib.request.urlopen(req, timeout=timeout)
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_exc = exc
+            if attempt + 1 >= retries:
+                break
+            time.sleep(1.5 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
+
+
 def http_json(url: str, timeout: int = 30) -> Any:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with _urlopen_retry(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode())
 
 
 def http_text(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read().decode("utf-8", errors="replace")
-    except Exception:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read().decode("utf-8", errors="replace")
+    with _urlopen_retry(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="replace")
 
 
 def parse_num(value: Any) -> float | None:
@@ -1087,6 +1098,17 @@ def blended_cb_win_stats(
     return out
 
 
+# TWSE 同一代碼可能同時有新檔 upcoming 與舊檔 cancelled；寫入 state 時保留較活躍的一筆。
+STATUS_RANK = {
+    "bidding": 5,
+    "awaiting_result": 4,
+    "upcoming": 3,
+    "completed": 2,
+    "past": 1,
+    "cancelled": 0,
+}
+
+
 def classify_status(row: dict[str, Any], today: date) -> str:
     if row.get("cancelled"):
         return "cancelled"
@@ -1548,6 +1570,18 @@ def save_state(state: dict[str, Any]) -> None:
     STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def auctions_to_state_map(rows: list[AuctionRow]) -> dict[str, dict[str, Any]]:
+    """同一 bond_code 多列時，留下狀態較活躍的一筆，避免 cancelled 覆寫 upcoming。"""
+    out: dict[str, dict[str, Any]] = {}
+    for a in rows:
+        prev = out.get(a.bond_code)
+        if prev is None or STATUS_RANK.get(a.status, 0) >= STATUS_RANK.get(
+            str(prev.get("status") or ""), 0
+        ):
+            out[a.bond_code] = asdict(a)
+    return out
+
+
 def detect_alerts(
     current: list[AuctionRow], previous: dict[str, Any]
 ) -> tuple[list[AuctionRow], list[str]]:
@@ -1982,7 +2016,7 @@ def run(args: argparse.Namespace) -> int:
         save_state(
             {
                 "last_run": datetime.now(TPE).isoformat(),
-                "auctions": {a.bond_code: asdict(a) for a in today_rows},
+                "auctions": auctions_to_state_map(today_rows),
             }
         )
     return 0
