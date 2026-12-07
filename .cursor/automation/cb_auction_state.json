@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T23:03:55.140116+08:00",
+  "last_run": "2026-12-07T23:02:18.052445+08:00",
   "auctions": {
     "7874": {
       "bond_code": "7874",
@@ -18,7 +18,7 @@
       "max_win_price": 0.0,
       "underwriting_price": 0.0,
       "cancelled": "",
-      "status": "upcoming",
+      "status": "bidding",
       "stock_code": "7874",
       "meta": null,
       "stock_price": null,
@@ -109,21 +109,21 @@
       "status": "bidding",
       "stock_code": "7801",
       "meta": null,
-      "stock_price": 69.0,
+      "stock_price": 63.8,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 51.72,
-      "bid_high": 62.07,
-      "fair_value": 57.24,
+      "bid_low": 47.82,
+      "bid_high": 57.39,
+      "fair_value": 52.93,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 1,700｜單標上限 222 張",
-        "興櫃／參考價 69.00 元，建議相對興櫃折價約 17%（約 8.3 折；體質 54/情緒 52）",
+        "興櫃／參考價 63.80 元，建議相對興櫃折價約 17%（約 8.3 折；體質 54/情緒 52）",
         "一般板初上櫃",
         "競拍規模約 0.7 億，偏小型、投機性較高",
-        "興櫃價為底標 1.7 倍，具合理溢價空間",
+        "興櫃價為底標 1.6 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 32%，情緒中性",
         "樣本 58 檔已開標股票競拍"
       ],
@@ -131,36 +131,36 @@
         "size_tier": "small",
         "market_cap_yi": 0.68,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 711525,
+        "deposit_est_twd": 707010,
         "tickets": [
           {
-            "price": 51.72,
-            "lots": 11,
-            "amount_twd": 568920,
+            "price": 47.82,
+            "lots": 12,
+            "amount_twd": 573840,
             "role": "cheap"
           },
           {
-            "price": 54.48,
-            "lots": 6,
-            "amount_twd": 326880,
+            "price": 50.38,
+            "lots": 7,
+            "amount_twd": 352660,
             "role": "core"
           },
           {
-            "price": 57.24,
+            "price": 52.93,
             "lots": 5,
-            "amount_twd": 286200,
+            "amount_twd": 264650,
             "role": "core"
           },
           {
-            "price": 59.66,
+            "price": 55.16,
             "lots": 3,
-            "amount_twd": 178980,
+            "amount_twd": 165480,
             "role": "core"
           },
           {
-            "price": 62.07,
+            "price": 57.39,
             "lots": 1,
-            "amount_twd": 62070,
+            "amount_twd": 57390,
             "role": "insure"
           }
         ],
@@ -173,7 +173,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 222,
-      "otc_price": 69.0,
+      "otc_price": 63.8,
       "discount_pct": 17.0,
       "quality_score": 54,
       "sentiment_score": 52,
@@ -199,20 +199,20 @@
       "status": "bidding",
       "stock_code": "7901",
       "meta": null,
-      "stock_price": 74.0,
+      "stock_price": 79.0,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 56.42,
-      "bid_high": 67.52,
-      "fair_value": 62.34,
+      "bid_low": 60.23,
+      "bid_high": 72.08,
+      "fair_value": 66.55,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 4,320｜單標上限 570 張",
-        "興櫃／參考價 74.00 元，建議相對興櫃折價約 16%（約 8.4 折；體質 62/情緒 52）",
+        "興櫃／參考價 79.00 元，建議相對興櫃折價約 16%（約 8.4 折；體質 62/情緒 52）",
         "一般板初上市，體質評分略加",
-        "興櫃價為底標 1.5 倍，具合理溢價空間",
+        "興櫃價為底標 1.6 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 32%，情緒中性",
         "樣本 58 檔已開標股票競拍"
       ],
@@ -220,36 +220,36 @@
         "size_tier": "small",
         "market_cap_yi": 2.09952,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 716075,
+        "deposit_est_twd": 698075,
         "tickets": [
           {
-            "price": 56.42,
+            "price": 60.23,
             "lots": 10,
-            "amount_twd": 564200,
+            "amount_twd": 602300,
             "role": "cheap"
           },
           {
-            "price": 59.38,
-            "lots": 6,
-            "amount_twd": 356280,
+            "price": 63.39,
+            "lots": 5,
+            "amount_twd": 316950,
             "role": "core"
           },
           {
-            "price": 62.34,
+            "price": 66.55,
             "lots": 4,
-            "amount_twd": 249360,
+            "amount_twd": 266200,
             "role": "core"
           },
           {
-            "price": 64.93,
-            "lots": 3,
-            "amount_twd": 194790,
+            "price": 69.31,
+            "lots": 2,
+            "amount_twd": 138620,
             "role": "core"
           },
           {
-            "price": 67.52,
+            "price": 72.08,
             "lots": 1,
-            "amount_twd": 67520,
+            "amount_twd": 72080,
             "role": "insure"
           }
         ],
@@ -262,7 +262,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 570,
-      "otc_price": 74.0,
+      "otc_price": 79.0,
       "discount_pct": 15.8,
       "quality_score": 62,
       "sentiment_score": 52,
@@ -288,18 +288,18 @@
       "status": "bidding",
       "stock_code": "4565",
       "meta": null,
-      "stock_price": 96.8,
+      "stock_price": 94.5,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 73.49,
-      "bid_high": 88.01,
-      "fair_value": 81.23,
+      "bid_low": 71.74,
+      "bid_high": 85.92,
+      "fair_value": 79.3,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 5,617｜單標上限 706 張",
-        "興櫃／參考價 96.80 元，建議相對興櫃折價約 16%（約 8.4 折；體質 60/情緒 52）",
+        "興櫃／參考價 94.50 元，建議相對興櫃折價約 16%（約 8.4 折；體質 60/情緒 52）",
         "一般板初上櫃",
         "興櫃價為底標 1.6 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 32%，情緒中性",
@@ -309,36 +309,36 @@
         "size_tier": "small",
         "market_cap_yi": 3.3702,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 419490,
+        "deposit_est_twd": 409511,
         "tickets": [
           {
-            "price": 73.49,
+            "price": 71.74,
             "lots": 8,
-            "amount_twd": 587920,
+            "amount_twd": 573920,
             "role": "cheap"
           },
           {
-            "price": 77.36,
+            "price": 75.52,
             "lots": 4,
-            "amount_twd": 309440,
+            "amount_twd": 302080,
             "role": "core"
           },
           {
-            "price": 81.23,
+            "price": 79.3,
             "lots": 3,
-            "amount_twd": 243690,
+            "amount_twd": 237899,
             "role": "core"
           },
           {
-            "price": 84.62,
+            "price": 82.61,
             "lots": 2,
-            "amount_twd": 169240,
+            "amount_twd": 165220,
             "role": "core"
           },
           {
-            "price": 88.01,
+            "price": 85.92,
             "lots": 1,
-            "amount_twd": 88010,
+            "amount_twd": 85920,
             "role": "insure"
           }
         ],
@@ -351,7 +351,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.3,
       "max_lot": 706,
-      "otc_price": 96.8,
+      "otc_price": 94.5,
       "discount_pct": 16.1,
       "quality_score": 60,
       "sentiment_score": 52,
@@ -377,21 +377,21 @@
       "status": "bidding",
       "stock_code": "7843",
       "meta": null,
-      "stock_price": 63.0,
+      "stock_price": 58.3,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 47.43,
-      "bid_high": 56.88,
-      "fair_value": 52.47,
+      "bid_low": 43.89,
+      "bid_high": 52.63,
+      "fair_value": 48.55,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 2,254｜單標上限 281 張",
-        "興櫃／參考價 63.00 元，建議相對興櫃折價約 17%（約 8.3 折；體質 56/情緒 52）",
+        "興櫃／參考價 58.30 元，建議相對興櫃折價約 17%（約 8.3 折；體質 56/情緒 52）",
         "一般板初上市，體質評分略加",
         "競拍規模約 0.8 億，偏小型、投機性較高",
-        "興櫃價為底標 1.8 倍，具合理溢價空間",
+        "興櫃價為底標 1.6 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 32%，情緒中性",
         "樣本 58 檔已開標股票競拍"
       ],
@@ -399,36 +399,36 @@
         "size_tier": "small",
         "market_cap_yi": 0.81144,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 701025,
+        "deposit_est_twd": 703789,
         "tickets": [
           {
-            "price": 47.43,
-            "lots": 12,
-            "amount_twd": 569160,
+            "price": 43.89,
+            "lots": 10,
+            "amount_twd": 438900,
             "role": "cheap"
           },
           {
-            "price": 49.95,
-            "lots": 7,
-            "amount_twd": 349650,
+            "price": 46.22,
+            "lots": 8,
+            "amount_twd": 369760,
             "role": "core"
           },
           {
-            "price": 52.47,
-            "lots": 5,
-            "amount_twd": 262350,
+            "price": 48.55,
+            "lots": 6,
+            "amount_twd": 291299,
             "role": "core"
           },
           {
-            "price": 54.67,
-            "lots": 3,
-            "amount_twd": 164010,
+            "price": 50.59,
+            "lots": 4,
+            "amount_twd": 202360,
             "role": "core"
           },
           {
-            "price": 56.88,
-            "lots": 1,
-            "amount_twd": 56880,
+            "price": 52.63,
+            "lots": 2,
+            "amount_twd": 105260,
             "role": "insure"
           }
         ],
@@ -441,7 +441,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 281,
-      "otc_price": 63.0,
+      "otc_price": 58.3,
       "discount_pct": 16.7,
       "quality_score": 56,
       "sentiment_score": 52,
@@ -467,21 +467,21 @@
       "status": "bidding",
       "stock_code": "7861",
       "meta": null,
-      "stock_price": 641.0,
+      "stock_price": 617.0,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 494.85,
-      "bid_high": 591.0,
-      "fair_value": 546.13,
+      "bid_low": 476.32,
+      "bid_high": 568.87,
+      "fair_value": 525.68,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 5,856｜單標上限 742 張",
-        "興櫃／參考價 641.00 元，建議相對興櫃折價約 15%（約 8.5 折；體質 68/情緒 52）",
+        "興櫃／參考價 617.00 元，建議相對興櫃折價約 15%（約 8.5 折；體質 68/情緒 52）",
         "一般板初上市，體質評分略加",
         "競拍規模約 24.0 億，規模較大",
-        "興櫃價為底標 1.6 倍，具合理溢價空間",
+        "興櫃價為底標 1.5 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 32%，情緒中性",
         "樣本 58 檔已開標股票競拍"
       ],
@@ -489,30 +489,30 @@
         "size_tier": "mid",
         "market_cap_yi": 23.9645088,
         "target_budget_twd": 2500000,
-        "deposit_est_twd": 1087990,
+        "deposit_est_twd": 1047250,
         "tickets": [
           {
-            "price": 494.85,
+            "price": 476.32,
             "lots": 1,
-            "amount_twd": 494850,
+            "amount_twd": 476320,
             "role": "cheap"
           },
           {
-            "price": 529.04,
+            "price": 509.23,
             "lots": 1,
-            "amount_twd": 529040,
+            "amount_twd": 509230,
             "role": "core"
           },
           {
-            "price": 561.09,
+            "price": 540.08,
             "lots": 1,
-            "amount_twd": 561090,
+            "amount_twd": 540080,
             "role": "core"
           },
           {
-            "price": 591.0,
+            "price": 568.87,
             "lots": 1,
-            "amount_twd": 591000,
+            "amount_twd": 568870,
             "role": "insure"
           }
         ],
@@ -525,7 +525,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 742,
-      "otc_price": 641.0,
+      "otc_price": 617.0,
       "discount_pct": 14.8,
       "quality_score": 68,
       "sentiment_score": 52,
@@ -551,18 +551,18 @@
       "status": "bidding",
       "stock_code": "7872",
       "meta": null,
-      "stock_price": 37.5,
+      "stock_price": 37.0,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 28.11,
-      "bid_high": 33.73,
-      "fair_value": 31.11,
+      "bid_low": 27.74,
+      "bid_high": 33.29,
+      "fair_value": 30.7,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 2,028｜單標上限 263 張",
-        "興櫃／參考價 37.50 元，建議相對興櫃折價約 17%（約 8.3 折；體質 54/情緒 52）",
+        "興櫃／參考價 37.00 元，建議相對興櫃折價約 17%（約 8.3 折；體質 54/情緒 52）",
         "建議上緣已高於歷史 P75 溢價價位 26.75，留意過熱追價風險",
         "一般板初上櫃",
         "競拍規模約 0.3 億，偏小型、投機性較高",
@@ -574,36 +574,36 @@
         "size_tier": "small",
         "market_cap_yi": 0.32448,
         "target_budget_twd": 1724999,
-        "deposit_est_twd": 823539,
+        "deposit_est_twd": 826559,
         "tickets": [
           {
-            "price": 28.11,
-            "lots": 20,
-            "amount_twd": 562200,
+            "price": 27.74,
+            "lots": 21,
+            "amount_twd": 582540,
             "role": "cheap"
           },
           {
-            "price": 29.61,
+            "price": 29.22,
             "lots": 14,
-            "amount_twd": 414539,
+            "amount_twd": 409080,
             "role": "core"
           },
           {
-            "price": 31.11,
+            "price": 30.7,
             "lots": 11,
-            "amount_twd": 342210,
+            "amount_twd": 337700,
             "role": "core"
           },
           {
-            "price": 32.42,
+            "price": 31.99,
             "lots": 7,
-            "amount_twd": 226940,
+            "amount_twd": 223929,
             "role": "core"
           },
           {
-            "price": 33.73,
+            "price": 33.29,
             "lots": 3,
-            "amount_twd": 101190,
+            "amount_twd": 99870,
             "role": "insure"
           }
         ],
@@ -616,7 +616,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 263,
-      "otc_price": 37.5,
+      "otc_price": 37.0,
       "discount_pct": 17.0,
       "quality_score": 54,
       "sentiment_score": 52,
@@ -639,21 +639,21 @@
       "max_win_price": 0.0,
       "underwriting_price": 0.0,
       "cancelled": "",
-      "status": "bidding",
+      "status": "awaiting_result",
       "stock_code": "8058",
       "meta": null,
-      "stock_price": 76.2,
+      "stock_price": 74.8,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 57.73,
-      "bid_high": 69.16,
-      "fair_value": 63.83,
+      "bid_low": 56.67,
+      "bid_high": 67.89,
+      "fair_value": 62.65,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 4,896｜單標上限 612 張",
-        "興櫃／參考價 76.20 元，建議相對興櫃折價約 16%（約 8.4 折；體質 59/情緒 52）",
+        "興櫃／參考價 74.80 元，建議相對興櫃折價約 16%（約 8.4 折；體質 59/情緒 52）",
         "一般板初上市，體質評分略加",
         "近期股票競拍中位溢價約 32%，情緒中性",
         "樣本 58 檔已開標股票競拍"
@@ -662,36 +662,36 @@
         "size_tier": "small",
         "market_cap_yi": 2.54592,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 704114,
+        "deposit_est_twd": 691145,
         "tickets": [
           {
-            "price": 57.73,
+            "price": 56.67,
             "lots": 9,
-            "amount_twd": 519569,
+            "amount_twd": 510030,
             "role": "cheap"
           },
           {
-            "price": 60.78,
+            "price": 59.66,
             "lots": 6,
-            "amount_twd": 364680,
+            "amount_twd": 357960,
             "role": "core"
           },
           {
-            "price": 63.83,
+            "price": 62.65,
             "lots": 4,
-            "amount_twd": 255320,
+            "amount_twd": 250600,
             "role": "core"
           },
           {
-            "price": 66.5,
+            "price": 65.27,
             "lots": 3,
-            "amount_twd": 199500,
+            "amount_twd": 195810,
             "role": "core"
           },
           {
-            "price": 69.16,
+            "price": 67.89,
             "lots": 1,
-            "amount_twd": 69160,
+            "amount_twd": 67890,
             "role": "insure"
           }
         ],
@@ -704,7 +704,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 612,
-      "otc_price": 76.2,
+      "otc_price": 74.8,
       "discount_pct": 16.2,
       "quality_score": 59,
       "sentiment_score": 52,
