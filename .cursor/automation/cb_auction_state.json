@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T23:01:37.716392+08:00",
+  "last_run": "2026-12-21T23:03:47.738836+08:00",
   "auctions": {
     "8345": {
       "bond_code": "8345",
@@ -21,18 +21,18 @@
       "status": "upcoming",
       "stock_code": "8345",
       "meta": null,
-      "stock_price": 42.5,
+      "stock_price": 42.0,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 31.99,
-      "bid_high": 38.37,
-      "fair_value": 35.39,
+      "bid_low": 31.62,
+      "bid_high": 37.92,
+      "fair_value": 34.98,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 4,094｜單標上限 588 張",
-        "興櫃／參考價 42.50 元，建議相對興櫃折價約 17%（約 8.3 折；體質 56/情緒 52）",
+        "興櫃／參考價 42.00 元，建議相對興櫃折價約 17%（約 8.3 折；體質 56/情緒 52）",
         "一般板初上市，體質評分略加",
         "競拍規模約 1.0 億，偏小型、投機性較高",
         "興櫃價為底標 1.8 倍，具合理溢價空間",
@@ -43,36 +43,36 @@
         "size_tier": "small",
         "market_cap_yi": 0.9612712,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 713345,
+        "deposit_est_twd": 705074,
         "tickets": [
           {
-            "price": 31.99,
+            "price": 31.62,
             "lots": 16,
-            "amount_twd": 511840,
+            "amount_twd": 505920,
             "role": "cheap"
           },
           {
-            "price": 33.69,
+            "price": 33.3,
             "lots": 11,
-            "amount_twd": 370590,
+            "amount_twd": 366299,
             "role": "core"
           },
           {
-            "price": 35.39,
+            "price": 34.98,
             "lots": 8,
-            "amount_twd": 283120,
+            "amount_twd": 279840,
             "role": "core"
           },
           {
-            "price": 36.88,
+            "price": 36.45,
             "lots": 5,
-            "amount_twd": 184400,
+            "amount_twd": 182250,
             "role": "core"
           },
           {
-            "price": 38.37,
+            "price": 37.92,
             "lots": 2,
-            "amount_twd": 76740,
+            "amount_twd": 75840,
             "role": "insure"
           }
         ],
@@ -85,7 +85,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 588,
-      "otc_price": 42.5,
+      "otc_price": 42.0,
       "discount_pct": 16.7,
       "quality_score": 56,
       "sentiment_score": 52,
@@ -111,20 +111,20 @@
       "status": "bidding",
       "stock_code": "7883",
       "meta": null,
-      "stock_price": 246.5,
+      "stock_price": 248.5,
       "parity": null,
       "conversion_price": null,
-      "bid_low": 188.72,
-      "bid_high": 225.7,
-      "fair_value": 208.44,
+      "bid_low": 190.25,
+      "bid_high": 227.53,
+      "fair_value": 210.13,
       "est_market_avg": null,
       "est_clear_price": null,
       "advice": "以興櫃價為錨、打適當折價階梯標；低價多張搶便宜、高價少張保命中。興櫃轉上市仍有破發與流動性風險，勿用滿額追高。",
       "notes": [
         "競拍張數 4,256｜單標上限 558 張",
-        "興櫃／參考價 246.50 元，建議相對興櫃折價約 15%（約 8.5 折；體質 64/情緒 52）",
+        "興櫃／參考價 248.50 元，建議相對興櫃折價約 15%（約 8.5 折；體質 64/情緒 52）",
         "一般板初上市，體質評分略加",
-        "興櫃價為底標 1.6 倍，具合理溢價空間",
+        "興櫃價為底標 1.7 倍，具合理溢價空間",
         "近期股票競拍中位溢價約 28%，情緒中性",
         "樣本 69 檔已開標股票競拍"
       ],
@@ -132,36 +132,36 @@
         "size_tier": "small",
         "market_cap_yi": 6.384,
         "target_budget_twd": 1500000,
-        "deposit_est_twd": 707975,
+        "deposit_est_twd": 713715,
         "tickets": [
           {
-            "price": 188.72,
+            "price": 190.25,
             "lots": 3,
-            "amount_twd": 566160,
+            "amount_twd": 570750,
             "role": "cheap"
           },
           {
-            "price": 198.58,
+            "price": 200.19,
             "lots": 1,
-            "amount_twd": 198580,
+            "amount_twd": 200190,
             "role": "core"
           },
           {
-            "price": 208.44,
+            "price": 210.13,
             "lots": 1,
-            "amount_twd": 208440,
+            "amount_twd": 210130,
             "role": "core"
           },
           {
-            "price": 217.07,
+            "price": 218.83,
             "lots": 1,
-            "amount_twd": 217070,
+            "amount_twd": 218830,
             "role": "core"
           },
           {
-            "price": 225.7,
+            "price": 227.53,
             "lots": 1,
-            "amount_twd": 225700,
+            "amount_twd": 227530,
             "role": "insure"
           }
         ],
@@ -174,7 +174,7 @@
       "asset_kind": "stock",
       "deposit_ratio": 0.5,
       "max_lot": 558,
-      "otc_price": 246.5,
+      "otc_price": 248.5,
       "discount_pct": 15.4,
       "quality_score": 64,
       "sentiment_score": 52,
@@ -193,9 +193,9 @@
       "auction_lots": 1750,
       "floor_price": 101.0,
       "min_lot": 1,
-      "min_win_price": 0.0,
-      "max_win_price": 0.0,
-      "underwriting_price": 0.0,
+      "min_win_price": 101.76,
+      "max_win_price": 105.1,
+      "underwriting_price": 102.64,
       "cancelled": "",
       "status": "awaiting_result",
       "stock_code": "4556",
@@ -208,67 +208,64 @@
         "issue_amount_100m": 2.0,
         "broker": "統一證",
         "auction_schedule": "競拍 12/15-12/17",
-        "premium_pct": 108.95,
-        "conversion_price": 105.81,
-        "listing_date": "2026/12/31"
+        "premium_pct": null,
+        "conversion_price": null,
+        "listing_date": "105.81"
       },
-      "stock_price": 91.3,
-      "parity": 86.29,
-      "conversion_price": 105.81,
-      "bid_low": 111.77,
-      "bid_high": 117.28,
-      "fair_value": 114.06,
-      "est_market_avg": 114.98,
-      "est_clear_price": 112.11,
+      "stock_price": 90.8,
+      "parity": null,
+      "conversion_price": null,
+      "bid_low": 111.66,
+      "bid_high": 117.23,
+      "fair_value": 114.01,
+      "est_market_avg": 114.93,
+      "est_clear_price": 112.0,
       "advice": "雙目標策略：命中率優先（核心倉在清算帶以上），且投標加權均價目標低於／接近預估全場均價。",
       "notes": [
-        "正股 4556 最近收盤 91.30 元",
-        "轉換價 105.81 元",
-        "轉換價值 86.3%，屬價外，主要受底標與信用/賣回條件支撐。",
-        "預估最低得標約 112.11｜預估全場均價約 114.98",
-        "歷史溢價樣本：均價中位 13.8%／清算中位 11.0%（P25~P75 均價 5.5%~20.9%）",
-        "公告轉換溢價率 108.95%",
+        "正股 4556 最近收盤 90.80 元",
+        "預估最低得標約 112.00｜預估全場均價約 114.93",
+        "歷史溢價樣本：均價中位 13.8%／清算中位 10.9%（P25~P75 均價 5.0%~20.6%）",
         "資金用途：未取得（用途未明，評分 50）",
         "查無董事會發行決議"
       ],
       "position": {
         "size_tier": "small",
-        "market_cap_yi": 38.62,
+        "market_cap_yi": 38.41,
         "target_budget_twd": 1100000,
-        "deposit_est_twd": 627450,
+        "deposit_est_twd": 627125,
         "tickets": [
           {
-            "price": 111.77,
+            "price": 111.66,
             "lots": 1,
-            "amount_twd": 111770,
+            "amount_twd": 111660,
             "role": "cheap"
           },
           {
-            "price": 112.91,
+            "price": 112.84,
             "lots": 2,
-            "amount_twd": 225820,
+            "amount_twd": 225680,
             "role": "core"
           },
           {
-            "price": 114.06,
+            "price": 114.01,
             "lots": 6,
-            "amount_twd": 684360,
+            "amount_twd": 684060,
             "role": "core"
           },
           {
-            "price": 115.67,
+            "price": 115.62,
             "lots": 1,
-            "amount_twd": 115670,
+            "amount_twd": 115620,
             "role": "core"
           },
           {
-            "price": 117.28,
+            "price": 117.23,
             "lots": 1,
-            "amount_twd": 117280,
+            "amount_twd": 117230,
             "role": "insure"
           }
         ],
-        "rationale": "市值約 39 億 → 小型股，基準配置 150 萬；查無董事會發行決議；TCRI 7 偏弱，部位下修控風險；有擔保（台中銀），部位略增。資金用途評分 50/100（用途未明）；建議 5 筆階梯標：命中率優先，均價目標低於／接近全場。",
+        "rationale": "市值約 38 億 → 小型股，基準配置 150 萬；查無董事會發行決議；TCRI 7 偏弱，部位下修控風險；有擔保（台中銀），部位略增。資金用途評分 50/100（用途未明）；建議 5 筆階梯標：命中率優先，均價目標低於／接近全場。",
         "purpose_category": "unknown",
         "purpose_score": 50,
         "purpose_label": "用途未明",
