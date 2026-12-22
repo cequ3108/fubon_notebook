@@ -14,6 +14,7 @@ import os
 import re
 import smtplib
 import sys
+import time
 import urllib.request
 from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
@@ -65,15 +66,17 @@ class Subscription:
     detail_url: str
 
 
-def http_text(url: str, retries: int = 3) -> str:
+def http_text(url: str, retries: int = 5) -> str:
     last_err: Exception | None = None
-    for _ in range(retries):
+    for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=45) as resp:
                 return resp.read().decode("utf-8", "replace")
         except Exception as exc:  # noqa: BLE001
             last_err = exc
+            if attempt + 1 < retries:
+                time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"無法讀取 {url}: {last_err}")
 
 
@@ -480,7 +483,7 @@ def send_email(
     html: str,
     card_paths: list[Path] | None = None,
 ) -> None:
-    from email_util import resolve_recipients, sender_credentials
+    from email_util import gmail_smtp, resolve_recipients, sender_credentials
 
     email, password = sender_credentials()
     recipients = resolve_recipients(email)
@@ -512,11 +515,21 @@ def send_email(
             msg.attach(att)
         return msg
 
-    # 逐一寄送，避免收件人互看信箱
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
-        smtp.login(email, password)
-        for to_addr in recipients:
-            smtp.sendmail(email, [to_addr], build_msg(to_addr).as_string())
+    # 逐一寄送，避免收件人互看信箱；Gmail SSL 偶發 EOF／timeout 時重試
+    last_exc: BaseException | None = None
+    for attempt in range(3):
+        try:
+            with gmail_smtp(timeout=60) as smtp:
+                smtp.login(email, password)
+                for to_addr in recipients:
+                    smtp.sendmail(email, [to_addr], build_msg(to_addr).as_string())
+            return
+        except (OSError, TimeoutError, smtplib.SMTPException) as exc:
+            last_exc = exc
+            print(f"WARN: 寄信失敗（第 {attempt + 1}/3 次）：{exc}", file=sys.stderr)
+            time.sleep(2.0 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
     print(f"已分別寄送至 {len(recipients)} 位收件人")
 
 def run(args: argparse.Namespace) -> int:

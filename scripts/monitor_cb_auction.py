@@ -326,7 +326,7 @@ class AuctionRow:
     fee_per_ticket: int = 400
 
 
-def _urlopen_retry(req: urllib.request.Request, timeout: int = 30, retries: int = 3):
+def _urlopen_retry(req: urllib.request.Request, timeout: int = 45, retries: int = 5):
     last_exc: BaseException | None = None
     for attempt in range(retries):
         try:
@@ -497,7 +497,7 @@ def fetch_emerging_price(
         )
         try:
             data = http_json(url)
-        except (urllib.error.URLError, json.JSONDecodeError, TimeoutError):
+        except (urllib.error.URLError, json.JSONDecodeError, TimeoutError, OSError):
             continue
         result = (data.get("chart") or {}).get("result") or []
         if not result:
@@ -540,7 +540,7 @@ def fetch_stock_close(
         url = f"https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?{q}"
         try:
             data = http_json(url)
-        except (urllib.error.URLError, json.JSONDecodeError):
+        except (urllib.error.URLError, json.JSONDecodeError, TimeoutError, OSError):
             continue
         if data.get("stat") != "OK" or not data.get("data"):
             continue
@@ -571,7 +571,7 @@ def load_shares_outstanding() -> dict[str, int]:
             shares = str(row.get("已發行普通股數或TDR原股發行股數") or "0").replace(",", "")
             if code and shares.isdigit():
                 out[code] = int(shares)
-    except (urllib.error.URLError, json.JSONDecodeError, TypeError):
+    except (urllib.error.URLError, json.JSONDecodeError, TypeError, TimeoutError, OSError):
         pass
     try:
         for row in http_json(TPEX_COMPANY_URL):
@@ -579,7 +579,7 @@ def load_shares_outstanding() -> dict[str, int]:
             shares = str(row.get("IssueShares") or "0").replace(",", "")
             if code and shares.isdigit():
                 out[code] = int(shares)
-    except (urllib.error.URLError, json.JSONDecodeError, TypeError):
+    except (urllib.error.URLError, json.JSONDecodeError, TypeError, TimeoutError, OSError):
         pass
     return out
 
@@ -1915,7 +1915,7 @@ def send_email(
     html: str,
     card_paths: list[Path] | None = None,
 ) -> None:
-    from email_util import resolve_recipients, sender_credentials
+    from email_util import gmail_smtp, resolve_recipients, sender_credentials
 
     email, password = sender_credentials()
     recipients = resolve_recipients(email)
@@ -1948,17 +1948,31 @@ def send_email(
             msg.attach(att)
         return msg
 
-    # 逐一寄送，避免收件人互看信箱
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
-        smtp.login(email, password)
-        for to_addr in recipients:
-            smtp.sendmail(email, [to_addr], build_msg(to_addr).as_string())
-    print(f"已分別寄送至 {len(recipients)} 位收件人")
+    # 逐一寄送，避免收件人互看信箱；Gmail SSL 偶發 EOF／timeout 時重試
+    last_exc: BaseException | None = None
+    for attempt in range(3):
+        try:
+            with gmail_smtp(timeout=60) as smtp:
+                smtp.login(email, password)
+                for to_addr in recipients:
+                    smtp.sendmail(email, [to_addr], build_msg(to_addr).as_string())
+            print(f"已分別寄送至 {len(recipients)} 位收件人")
+            return
+        except (OSError, TimeoutError, smtplib.SMTPException) as exc:
+            last_exc = exc
+            print(f"WARN: 寄信失敗（第 {attempt + 1}/3 次）：{exc}", file=sys.stderr)
+            time.sleep(2.0 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
 
 def run(args: argparse.Namespace) -> int:
     today = datetime.now(TPE).date()
     raw = fetch_auctions()
-    ipo_map = fetch_cb_ipo_table()
+    try:
+        ipo_map = fetch_cb_ipo_table()
+    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        print(f"WARN: 無法抓取可轉債 IPO 表：{exc}", file=sys.stderr)
+        ipo_map = {}
     cb_stats = historical_premium_stats(raw, asset_kind="cb")
     stock_stats = historical_premium_stats(raw, asset_kind="stock")
     shares_map = load_shares_outstanding()
