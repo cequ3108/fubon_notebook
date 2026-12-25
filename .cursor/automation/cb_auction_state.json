@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24T23:01:21.712114+08:00",
+  "last_run": "2026-12-25T23:04:32.774314+08:00",
   "auctions": {
     "7729": {
       "bond_code": "7729",
@@ -182,7 +182,7 @@
       "max_win_price": 0.0,
       "underwriting_price": 0.0,
       "cancelled": "",
-      "status": "bidding",
+      "status": "awaiting_result",
       "stock_code": "8345",
       "meta": null,
       "stock_price": 41.0,
